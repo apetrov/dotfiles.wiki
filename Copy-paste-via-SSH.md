@@ -5,7 +5,7 @@ ForwardX11 yes
 
 ### Sanity check
 0. Start `XQuartz.app`
-1 In `XQuartz.app > XQuartz > Preferences > Pasteboard` check all options
+1. In `XQuartz.app > XQuartz > Preferences > Pasteboard` check all options
 2. SSH to the server
 3. `echo $DISPLAY` to return something similar to "localhost:10.0"
 4. `echo $DISPLAY` to produce the same output inside TMUX session
