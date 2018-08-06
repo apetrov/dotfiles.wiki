@@ -11,7 +11,7 @@ ForwardX11 yes
 4. `echo $DISPLAY` to produce the same output inside TMUX session
 5. `xeyes` to start simple X11 app on local machine
 6. `ls * | xclip -sel c` to load ls output to local clipboard
-7. in vim set X11 register with `set clipboard=unnamedplus`
+7. in vim set X11 register with `set clipboard=unnamed`
 8. copy paste in VIM to share clipboard with local machine.
 
 ### Side effects:
