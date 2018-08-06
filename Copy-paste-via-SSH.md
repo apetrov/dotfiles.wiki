@@ -15,7 +15,5 @@ ForwardX11 yes
 8. copy paste in VIM to share clipboard with local machine.
 
 ### Side effects:
-1. Noticeable delay in vim yank.
-
 1. Vim yank has a noticable delay
-
+2. It's neccessary to restart vim inside TMUX when reconnecting
